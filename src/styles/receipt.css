@@ -1,0 +1,142 @@
+/* =========================================================
+   Receipt Card Styles (Screen)
+   ========================================================= */
+.receipt-wrapper {
+  margin-top: 0.5rem;
+}
+
+.receipt-card {
+  background-color: #ffffff;
+  border: 2px solid #1d4ed8;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.receipt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.college-name {
+  color: #1e40af;
+  font-size: 1.35rem;
+}
+
+.college-meta {
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.receipt-meta {
+  text-align: right;
+  font-size: 0.92rem;
+}
+
+.receipt-student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem 1.5rem;
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+  font-size: 0.93rem;
+}
+
+.receipt-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.25rem;
+}
+
+.receipt-table th,
+.receipt-table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.receipt-table thead th {
+  background-color: #eff6ff;
+  color: #1e40af;
+  font-weight: 700;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+.receipt-total-row td {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e40af;
+  border-top: 2px solid #1d4ed8;
+  border-bottom: none;
+}
+
+.receipt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.receipt-note {
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.receipt-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+  .receipt-card {
+    padding: 1.25rem;
+  }
+
+  .receipt-meta {
+    text-align: left;
+  }
+
+  .receipt-student-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   Print Styles — ONLY the Receipt Prints
+   ========================================================= */
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  /* Hide header, footer, forms, summary, history, and print button */
+  .no-print {
+    display: none !important;
+  }
+
+  .main-content {
+    padding: 0;
+  }
+
+  .receipt-card {
+    border: 1px solid #000000;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 1.5rem;
+  }
+}
