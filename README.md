@@ -2,7 +2,7 @@
 
 A beginner-friendly React (Vite) + plain CSS project to calculate semester fees, apply scholarships and late fines, and generate printable receipts.
 
-# Quick Start
+## Quick Start
 
 ```bash
 npm install
